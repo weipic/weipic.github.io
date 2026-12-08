@@ -951,6 +951,38 @@ window.PORTFOLIO_DATA = {
         "description": "香港・バンコク・大阪・東京・高雄・台北｜ツアーグッズ"
       },
       {
+        "id": "conc-9",
+        "title": "2026 国立台北科技大学キャンパスコンサート",
+        "client": "NTUTSU",
+        "year": "2026",
+        "cover": "../assets/images/concert/2026北科校園演唱會 (15).webp",
+        "position": "center 0%",
+        "links": [
+          {
+            "label": "台北科技大学学生会 Instagram 投稿",
+            "url": "https://www.instagram.com/p/DgM3DYjkpBR/?img_index=16"
+          }
+        ],
+        "photos": [
+          "../assets/images/concert/2026北科校園演唱會 (1).webp",
+          "../assets/images/concert/2026北科校園演唱會 (2).webp",
+          "../assets/images/concert/2026北科校園演唱會 (3).webp",
+          "../assets/images/concert/2026北科校園演唱會 (4).webp",
+          "../assets/images/concert/2026北科校園演唱會 (5).webp",
+          "../assets/images/concert/2026北科校園演唱會 (6).webp",
+          "../assets/images/concert/2026北科校園演唱會 (7).webp",
+          "../assets/images/concert/2026北科校園演唱會 (8).webp",
+          "../assets/images/concert/2026北科校園演唱會 (9).webp",
+          "../assets/images/concert/2026北科校園演唱會 (10).webp",
+          "../assets/images/concert/2026北科校園演唱會 (11).webp",
+          "../assets/images/concert/2026北科校園演唱會 (12).webp",
+          "../assets/images/concert/2026北科校園演唱會 (13).webp",
+          "../assets/images/concert/2026北科校園演唱會 (14).webp",
+          "../assets/images/concert/2026北科校園演唱會 (15).webp"
+        ],
+        "description": "2026.11.18｜キーボードを叩くより、今夜はこの世界を鳴らしたい"
+      },
+      {
         "id": "conc-8",
         "title": "Pika Chiu 2024 クリスマスイブ・ポップアップライブ",
         "client": "Pika Chiu",
@@ -999,6 +1031,42 @@ window.PORTFOLIO_DATA = {
           "../assets/images/event/Lulu (8).webp"
         ],
         "description": "feat. 陳漢典、Lulu"
+      },
+      {
+        "id": "ev-21",
+        "title": "2026 台北科技大学 琢玉ウィーク",
+        "client": "NTUT",
+        "year": "2026",
+        "cover": "../assets/images/event/WEI06758.webp",
+        "position": "48% 90%",
+        "photos": [
+          "../assets/images/event/WEI06758.webp",
+          "../assets/images/event/WEI06772.webp",
+          "../assets/images/event/WEI_7642.webp",
+          "../assets/images/event/WEI_7643.webp",
+          "../assets/images/event/WEI_7645.webp",
+          "../assets/images/event/WEI_7654.webp",
+          "../assets/images/event/WEI_7656.webp",
+          "../assets/images/event/WEI_7659.webp",
+          "../assets/images/event/WEI_7695.webp",
+          "../assets/images/event/WEI_7711.webp",
+          "../assets/images/event/WEI_7733.webp",
+          "../assets/images/event/WEI_7756.webp",
+          "../assets/images/event/WEI_7766.webp",
+          "../assets/images/event/WEI_7782.webp",
+          "../assets/images/event/WEI_7789.webp",
+          "../assets/images/event/WEI_7816.webp",
+          "../assets/images/event/WEI_7860.webp",
+          "../assets/images/event/WEI_7880.webp",
+          "../assets/images/event/WEI_7908.webp",
+          "../assets/images/event/WEI_7909.webp",
+          "../assets/images/event/WEI_7913.webp",
+          "../assets/images/event/WEI_7989.webp",
+          "../assets/images/event/WEI_8000.webp",
+          "../assets/images/event/WEI_8049.webp",
+          "../assets/images/event/WEI_8081.webp"
+        ],
+        "description": "支えが、成長を生む｜琢玉プロジェクトを起点に、宋恭源奨学金と原住民族学生リソースセンターをつなぎ、制度・ケア・文化的支援を通じて学生の成長に寄り添う台北科技大学の取り組みを記録。"
       },
       {
         "id": "ev-19",

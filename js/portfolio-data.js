@@ -994,6 +994,35 @@ window.PORTFOLIO_DATA = {
         description: "香港 曼谷 大阪 東京 高雄 台北｜周邊商品"
       },
       {
+        id: "conc-9",
+        title: "2026 國立臺北科技大學校園演唱會",
+        client: "NTUTSU",
+        year: "2026",
+        cover: "assets/images/concert/2026北科校園演唱會 (15).webp",
+        position: "center 0%",
+        links: [
+          { label: "北科學生會 Instagram 貼文", url: "https://www.instagram.com/p/DgM3DYjkpBR/?img_index=16" }
+        ],
+        photos: [
+          "assets/images/concert/2026北科校園演唱會 (1).webp",
+          "assets/images/concert/2026北科校園演唱會 (2).webp",
+          "assets/images/concert/2026北科校園演唱會 (3).webp",
+          "assets/images/concert/2026北科校園演唱會 (4).webp",
+          "assets/images/concert/2026北科校園演唱會 (5).webp",
+          "assets/images/concert/2026北科校園演唱會 (6).webp",
+          "assets/images/concert/2026北科校園演唱會 (7).webp",
+          "assets/images/concert/2026北科校園演唱會 (8).webp",
+          "assets/images/concert/2026北科校園演唱會 (9).webp",
+          "assets/images/concert/2026北科校園演唱會 (10).webp",
+          "assets/images/concert/2026北科校園演唱會 (11).webp",
+          "assets/images/concert/2026北科校園演唱會 (12).webp",
+          "assets/images/concert/2026北科校園演唱會 (13).webp",
+          "assets/images/concert/2026北科校園演唱會 (14).webp",
+          "assets/images/concert/2026北科校園演唱會 (15).webp"
+        ],
+        description: "2026.11.18｜比起敲鍵盤，今晚更想敲響這個世界"
+      },
+      {
         id: "conc-8",
         title: "2024邱振哲-聖誕夜快閃演出",
         client: "Pika Chiu",
@@ -1039,6 +1068,42 @@ window.PORTFOLIO_DATA = {
           "assets/images/event/Lulu (8).webp",
         ],
         description: "feat. 陳漢典、Lulu"
+      },
+      {
+        id: "ev-21",
+        title: "2026 北科大琢玉週",
+        client: "NTUT",
+        year: "2026",
+        cover: "assets/images/event/WEI06758.webp",
+        position: "48% 90%",
+        photos: [
+          "assets/images/event/WEI06758.webp",
+          "assets/images/event/WEI06772.webp",
+          "assets/images/event/WEI_7642.webp",
+          "assets/images/event/WEI_7643.webp",
+          "assets/images/event/WEI_7645.webp",
+          "assets/images/event/WEI_7654.webp",
+          "assets/images/event/WEI_7656.webp",
+          "assets/images/event/WEI_7659.webp",
+          "assets/images/event/WEI_7695.webp",
+          "assets/images/event/WEI_7711.webp",
+          "assets/images/event/WEI_7733.webp",
+          "assets/images/event/WEI_7756.webp",
+          "assets/images/event/WEI_7766.webp",
+          "assets/images/event/WEI_7782.webp",
+          "assets/images/event/WEI_7789.webp",
+          "assets/images/event/WEI_7816.webp",
+          "assets/images/event/WEI_7860.webp",
+          "assets/images/event/WEI_7880.webp",
+          "assets/images/event/WEI_7908.webp",
+          "assets/images/event/WEI_7909.webp",
+          "assets/images/event/WEI_7913.webp",
+          "assets/images/event/WEI_7989.webp",
+          "assets/images/event/WEI_8000.webp",
+          "assets/images/event/WEI_8049.webp",
+          "assets/images/event/WEI_8081.webp"
+        ],
+        description: "支持，讓成長發生｜從琢玉計畫出發，串連宋恭源獎學金與原住民族學生資源中心，呈現北科大如何透過制度、關懷與文化支持，陪伴學生持續成長。"
       },
       {
         id: "ev-19",
